@@ -7,13 +7,13 @@
 class Emeraldian < Formula
   desc "Terminal UI for Obsidian vaults, with a graph and an assistant"
   homepage "https://github.com/iamrohithrnair/emeraldian"
-  version "0.10.5"
+  version "0.10.6"
   license "GPL-3.0-or-later"
 
   on_macos do
     on_arm do
-      url "https://github.com/iamrohithrnair/emeraldian/releases/download/v0.10.5/emeraldian-aarch64-apple-darwin.tar.gz"
-      sha256 "a0b37f96bac7156e761d1370dd3e0b4ef9add7114cc19a35cd7bccdfd39c046f"
+      url "https://github.com/iamrohithrnair/emeraldian/releases/download/v0.10.6/emeraldian-aarch64-apple-darwin.tar.gz"
+      sha256 "f1404560e9e478b5f8dcdda5f96a772e87d252547865d33746491a1d3e67c57d"
     end
     on_intel do
       # Apple silicon only; Intel Macs build from source.
@@ -23,12 +23,12 @@ class Emeraldian < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/iamrohithrnair/emeraldian/releases/download/v0.10.5/emeraldian-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "665dd34fc6b21b2f6a58bc219a1fb66aab2c672e3861f67c86fd3c16753379f5"
+      url "https://github.com/iamrohithrnair/emeraldian/releases/download/v0.10.6/emeraldian-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c66f3a377bfe630948534848da9275340885f201dccf80273b679a629e6d8261"
     end
     on_intel do
-      url "https://github.com/iamrohithrnair/emeraldian/releases/download/v0.10.5/emeraldian-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8a1c4a8a517751e86dbc60edd4f71bc1015d44efbd3231bc018106ddbd4291cd"
+      url "https://github.com/iamrohithrnair/emeraldian/releases/download/v0.10.6/emeraldian-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "54f8ab3a38ddd54130ac16dd175ae952f1bd8895fef3151676a73be68d576da0"
     end
   end
 
